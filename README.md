@@ -95,4 +95,4 @@ Get-ADGroupMember GG_IT
 
 ## Screenshots
 
-Screenshots of the lab setup, script execution, and verification results can be added to a `Screenshots/` folder and linked here as the project documentation is expanded.
+Screenshots of the lab setup, script execution, and verification results can be added to a `Screenshots.md` file.
